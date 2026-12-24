@@ -1,0 +1,4 @@
+Date,Day,Time in,Time out,Break (min),Hours,Work done,What I learned,Supervisor remarks
+01 Dec 2026,Tue,09:30,17:30,45,7.25,"Induction with the team lead. Set up laptop, Git, VS Code and test server access.",How the team uses branches and pull requests.,
+02 Dec 2026,Wed,09:30,18:00,45,7.75,Read the project README and ran the app locally. Fixed a typo in the sign-up page as a first pull request.,The steps a change goes through before it is merged.,
+03 Dec 2026,Thu,09:30,17:30,45,7.25,Fixed a form validation bug on the sign-up page (ticket 142). Wrote two unit tests.,Writing the test first makes the fix easy to check.,

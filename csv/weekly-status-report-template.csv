@@ -1,0 +1,28 @@
+Section,Item,Status / value,Note
+Details,Project,Website redesign,
+Details,Client / sponsor,Kavya Foods,
+Details,Project manager,Ananya Rao,
+Details,Week ending,2026-12-18,
+Details,Report number,6,
+Details,Overall status,Amber,
+Summary,,,Design is signed off and 4 of 7 pages are built. The product page is 4 days behind because the photos arrived late. Launch is still possible on 15 Jan if the client approves the copy by 23 Dec.
+Status by area,Scope,Green,No change since kickoff
+Status by area,Schedule,Amber,Product page 4 days late (photos)
+Status by area,Budget / hours,Green,"62% of hours used, 57% of the work done"
+Status by area,Team,Green,Full team this week
+Status by area,Quality,Green,No open bugs on finished pages
+Milestone,Design sign-off,Done,Owner Ananya; planned 2026-12-04; forecast 2026-12-04
+Milestone,Home and about pages built,Done,Owner Rahul; planned 2026-12-11; forecast 2026-12-11
+Milestone,Product page built,Late,Owner Rahul; planned 2026-12-16; forecast 2026-12-20
+Milestone,Copy approved by client,In progress,Owner Kavya Foods; planned 2026-12-23; forecast 2026-12-23
+Milestone,Launch,Not started,Owner Ananya; planned 2027-01-15; forecast 2027-01-15
+Hours,Budget / used / this week,240 / 149 / 31,"62% used, 91 left"
+Done this week,Contact and blog pages built,,
+Done this week,Design sign-off for the mobile menu,,
+Done this week,Hosting moved to the client's account,,
+Next week,Finish the product page,,
+Next week,Build the order form,,
+Next week,Send the copy for approval,,
+Issue,Product photos arrived 4 days late,Medium,"Owner Rahul; Build with the photos we have, swap the rest on 21 Dec; due 2026-12-21"
+Risk,Copy approval may slip past the holidays,High,Owner Ananya; Agreed a call with the client on 22 Dec; due 2026-12-22
+Decision needed,Approve the final copy for all pages,Kavya Foods,by 2026-12-23

@@ -1,0 +1,4 @@
+Date,Start,End,Task / activity,Project / client,Status,Hours,Notes / blockers
+2026-11-09,09:30,11:00,Reply to client emails,Acme,Done,1.5,Two quotes sent
+2026-11-09,11:00,13:00,Fix login bug,Website,In progress,2,Waiting for test account
+2026-11-09,14:00,15:30,Weekly planning call,Internal,Done,1.5,

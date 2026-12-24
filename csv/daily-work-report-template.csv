@@ -1,0 +1,5 @@
+Date,Name,Task,Project / client,Status,Hours,Result / output,Issues / blockers
+2026-11-21,Your name,Replied to client emails,Acme,Done,1.5,Sent two quotes,
+2026-11-21,Your name,Fixed the export bug,Website,In progress,2,CSV dates still wrong,Waiting for test data
+2026-11-21,Your name,Weekly planning call,Internal,Done,1,Next week agreed,
+2026-11-21,Your name,Prepared invoice drafts,Billing,Done,1.5,4 invoices ready to send,
